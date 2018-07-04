@@ -9,8 +9,10 @@
         {
             var builder = new ODataModelBuilder();
             var tests = builder.EntitySet<TestEntity>( "Tests" ).EntityType;
+            var neutralTests = builder.EntitySet<TestNeutralEntity>( "NeutralTests" ).EntityType;
 
             tests.HasKey( t => t.Id );
+            neutralTests.HasKey( t => t.Id );
             Model = builder.GetEdmModel();
         }
 
