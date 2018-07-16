@@ -40,7 +40,7 @@
         }
 
         [Fact]
-        public async Task service_document_should_return_400_for_unsupported_url_api_version()
+        public async Task then_service_document_should_return_400_for_unsupported_url_api_version()
         {
             // arrange
             var requestUrl = $"v4";
@@ -55,7 +55,7 @@
         }
 
         [Fact]
-        public async Task metadata_should_return_400_for_unsupported_url_api_version()
+        public async Task then_X24metadata_should_return_400_for_unsupported_url_api_version()
         {
             // arrange
 
