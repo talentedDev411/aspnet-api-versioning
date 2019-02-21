@@ -3,11 +3,11 @@
     using Microsoft.AspNetCore.Mvc.ApplicationModels;
     using System;
 
-    /// <summary>
-    /// Defines the behavior of a convention builder for a controller.
-    /// </summary>
+    /// <content>
+    /// Provides additional implementation specific to ASP.NET Core.
+    /// </content>
     [CLSCompliant( false )]
-    public interface IControllerConventionBuilder : IApiVersionConventionBuilder, IApiVersionConvention<ControllerModel>
+    public partial interface IControllerConventionBuilder : IApiVersionConvention<ControllerModel>
     {
     }
 }

@@ -17,7 +17,7 @@ namespace Microsoft.AspNetCore.Mvc.Versioning.Conventions
 #if !WEBAPI
     [CLSCompliant( false )]
 #endif
-    public interface IActionConventionBuilder<T>
+    public interface IActionConventionBuilder<T> : IMapToApiVersionConventionBuilder
 #if WEBAPI
         where T : IHttpController
 #endif
@@ -27,7 +27,7 @@ namespace Microsoft.AspNetCore.Mvc.Versioning.Conventions
         /// </summary>
         /// <param name="actionMethod">The controller action <see cref="MethodInfo">method</see>
         /// to get or create a convention for.</param>
-        /// <returns>A new or existing <see cref="ActionApiVersionConventionBuilder{T}"/>.</returns>
-        ActionApiVersionConventionBuilder<T> Action( MethodInfo actionMethod );
+        /// <returns>A new or existing <see cref="IActionConventionBuilder{T}"/>.</returns>
+        IActionConventionBuilder<T> Action( MethodInfo actionMethod );
     }
 }
